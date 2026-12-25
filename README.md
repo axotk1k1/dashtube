@@ -20,8 +20,8 @@ DashTube состоит из двух приложений:
 
 | Приложение | SHA-256 |
 |---|---|
-| **[DashTube-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTube-v1.0.apk)** | `9c3992366074966c547defba7c92f7931a68de367c333cef3c884aecc8a4d4f4` |
-| **[DashTubeSplit-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTubeSplit-v1.0.apk)** | `306e671cbb6fbd397839f5fe1e05cf78a3ffd11ddafe33896563eb7a75997640` |
+| **[DashTube-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTube-v1.0.apk)** | `bc8e1354f66aadc1494361626bd0ef9958852b8ecad7da2e3d57677933a20ee1` |
+| **[DashTubeSplit-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTubeSplit-v1.0.apk)** | `ac019270c651aecce954147bb8a4b86b4c4ec68d519d0bb636e8e3e107383bfe` |
 
 Приложения работают и по отдельности. Полный экран есть только в DashTube. Приложения ставятся на Android 11 и новее, но на экране машины DashTube появится только с Android 15.
 
@@ -37,10 +37,24 @@ DashTube состоит из двух приложений:
 
 ## Возможности
 
+### YouTube без рекламы
+Работает в обоих приложениях, включено сразу:
+
+- **Блокировка рекламы:** запросы к рекламным серверам не отправляются, реклама вырезается до запуска видео, а если всё же появилась, сразу проматывается
+- **Чистая страница:** рекламные блоки в ленте и карточки поверх конца видео скрыты
+- **Пропуск спонсорских вставок** и саморекламы авторов по базе [SponsorBlock](https://sponsor.ajay.app). Вернулись в пропущенное место вручную: второй раз оно не пропустится
+- **Без остановок:** YouTube не прерывает видео вопросом «Вы ещё смотрите?»
+
+Отключается в меню качества пунктом «Без рекламы», отдельно в каждом приложении. SponsorBlock не получает номер видео, только начало хеша, общее для многих роликов.
+
+> [!NOTE]
+> Блокировка рекламы нарушает правила YouTube, и после изменений на сайте она может перестать работать. Если видео не открывается, выключите «Без рекламы» и откройте его заново.
+
 ### DashTube
 - Лента и поиск YouTube, страница видео с комментариями и рекомендациями
 - Чистый плеер на весь экран: пауза, ±10 секунд, предыдущее и следующее видео, название и полоса перемотки
 - Мини-окно: видео продолжает играть, пока вы листаете ленту
+- Звук включается сам: YouTube запускает видео без него
 - Открывает видео, которыми вы поделились из других приложений («Поделиться» → DashTube)
 
 ### DashTube Split
@@ -49,6 +63,8 @@ DashTube состоит из двух приложений:
 - Список видео и поиск в стиле Android Auto: выбирать можно крутилкой, стрелками и кнопкой «выбор»
 - Плеер рядом с картой: все основные кнопки в одном столбце, до них достают кнопки машины
 - «Продолжить просмотр» с того же места
+- Похожие видео по последнему просмотренному, даже без входа в аккаунт
+- На вопрос YouTube о файлах cookie можно ответить кнопками машины
 - Видео можно передать из DashTube одной кнопкой: оно продолжится с того же места. Android Auto попросит нажать на карточку
 - Кнопки скрываются сами
 
@@ -87,6 +103,6 @@ Pixel 8 (Android 16) и эмулятор Android Auto (Desktop Head Unit). В н
 
 ---
 
-**English:** DashTube brings YouTube to Android Auto for use while parked: a full-screen player, a player next to the map (DashTube Split), quality selection, voice search and control with the car's knob, arrows and select button (in DashTube Split). DashTube closes when the car starts to move; Split hides the picture and keeps the sound.
+**English:** DashTube brings YouTube to Android Auto for use while parked: a full-screen player, a player next to the map (DashTube Split), ad blocking, SponsorBlock, quality selection, voice search and control with the car's knob, arrows and select button (in DashTube Split). DashTube closes when the car starts to move; Split hides the picture and keeps the sound.
 
-<sub>Неофициальный проект, не связан с Google и YouTube.</sub>
+<sub>Неофициальный проект, не связан с Google и YouTube. Данные о спонсорских вставках: [SponsorBlock](https://sponsor.ajay.app), лицензия [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).</sub>
