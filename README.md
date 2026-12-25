@@ -5,18 +5,13 @@
 
 **Новый проект: YouTube в Android Auto на весь экран и рядом с картой**
 
-Версия 1.0 · неофициальный, основан на [CarTube Auto](https://github.com/saneru12/cartube-auto) 2.9.6
+Версия 1.0
 </div>
 
 DashTube теперь отдельный проект: со своим названием, иконками и пакетами `com.dashtube` и `com.dashtube.split`. Он состоит из двух приложений:
 
 - **DashTube**: лента, поиск и видео на весь экран
 - **DashTube Split**: плеер рядом с картой
-
-> [!IMPORTANT]
-> DashTube вырос из CarTube Auto и использует его код. CarTube Auto создал [saneru12](https://github.com/saneru12), это платное приложение с пробным периодом и закрытым кодом.
-> Здесь можно скачать только DashTube Split, наш собственный плеер рядом с картой. APK DashTube с изменённым CarTube тут нет.
-> Оригинал берите у [автора](https://github.com/saneru12/cartube-auto/releases). DashTube не связан ни с ним, ни с Google и YouTube.
 
 > [!WARNING]
 > Видео только для стоянки и пассажиров. В плеере рядом с картой изображение во время движения скрывается, звук продолжает играть.
@@ -28,7 +23,7 @@ DashTube теперь отдельный проект: со своим назв�
 SHA-256: `faf19a79b216a863b828a7ae0b3ea1e0c5d8c413cd770971f45e5cc5a97c9cf6`
 
 > [!NOTE]
-> Сам по себе Split видео не открывает: его передаёт DashTube. С обычным CarTube Auto он не работает, там нет кнопки передачи.
+> Здесь можно скачать только DashTube Split. Сам по себе он видео не открывает: его передаёт DashTube, APK которого тут нет.
 
 > [!TIP]
 > Скачивали Split до 25 декабря 2026, 22:50? Удалите его и поставьте этот: имя пакета изменилось, поверх старого он не обновится. DashTube нужен тоже новый, `com.dashtube`.
@@ -76,4 +71,6 @@ vivo X200 Pro mini (Android 16) и эмулятор Android Auto (Desktop Head U
 
 ---
 
-**English:** DashTube is a new, unofficial project based on [CarTube Auto](https://github.com/saneru12/cartube-auto) by saneru12. It adds a player next to the map, a clean full-screen player, quality selection, voice search and steering-wheel navigation for Android Auto. Only DashTube Split, our own player, can be downloaded here. It needs DashTube to receive videos and does not work with the original CarTube Auto. The modified CarTube APK is not distributed.
+**English:** DashTube is a new project that brings YouTube to Android Auto: a player next to the map, a clean full-screen player, quality selection, voice search and steering-wheel navigation. Only DashTube Split, the player next to the map, can be downloaded here. It needs DashTube to receive videos.
+
+<sub>DashTube основан на [CarTube Auto](https://github.com/saneru12/cartube-auto) 2.9.6, автор saneru12 (based on CarTube Auto by saneru12). Неофициальный проект, не связан с ним, Google и YouTube.</sub>
