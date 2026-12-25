@@ -3,13 +3,18 @@
 
 # DashTube
 
-**Неофициальная модификация [CarTube Auto](https://github.com/saneru12/cartube-auto): YouTube в Android Auto, в том числе рядом с картой**
+**Новый проект: YouTube в Android Auto на весь экран и рядом с картой**
 
-Версия 1.0 · основана на CarTube Auto 2.9.6
+Версия 1.0 · неофициальный, основан на [CarTube Auto](https://github.com/saneru12/cartube-auto) 2.9.6
 </div>
 
+DashTube теперь отдельный проект: со своим названием, иконками и пакетами `com.dashtube` и `com.dashtube.split`. Он состоит из двух приложений:
+
+- **DashTube**: лента, поиск и видео на весь экран
+- **DashTube Split**: плеер рядом с картой
+
 > [!IMPORTANT]
-> CarTube Auto создал [saneru12](https://github.com/saneru12), это платное приложение с пробным периодом и закрытым кодом.
+> DashTube вырос из CarTube Auto и использует его код. CarTube Auto создал [saneru12](https://github.com/saneru12), это платное приложение с пробным периодом и закрытым кодом.
 > Здесь можно скачать только DashTube Split, наш собственный плеер рядом с картой. APK DashTube с изменённым CarTube тут нет.
 > Оригинал берите у [автора](https://github.com/saneru12/cartube-auto/releases). DashTube не связан ни с ним, ни с Google и YouTube.
 
@@ -20,10 +25,13 @@
 
 **[DashTubeSplit-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTubeSplit-v1.0.apk)** · Android 11 и новее
 
-SHA-256: `aa601242d4a3b4e247b9198543ebeac5abf9630faea3c36a17fb1f714ebcffd2`
+SHA-256: `faf19a79b216a863b828a7ae0b3ea1e0c5d8c413cd770971f45e5cc5a97c9cf6`
 
 > [!NOTE]
 > Сам по себе Split видео не открывает: его передаёт DashTube. С обычным CarTube Auto он не работает, там нет кнопки передачи.
+
+> [!TIP]
+> Скачивали Split до 25 декабря 2026, 22:50? Удалите его и поставьте этот: имя пакета изменилось, поверх старого он не обновится. DashTube нужен тоже новый, `com.dashtube`.
 
 ### Установка
 1. Установите APK на телефон.
@@ -64,8 +72,8 @@ SHA-256: `aa601242d4a3b4e247b9198543ebeac5abf9630faea3c36a17fb1f714ebcffd2`
 Стрелки и джойстик Android Auto таким приложениям не передаёт.
 
 ## Что проверено
-Pixel 8 и эмулятор Android Auto (Desktop Head Unit). В настоящей машине ещё не проверялось.
+vivo X200 Pro mini (Android 16) и эмулятор Android Auto (Desktop Head Unit). Предыдущая сборка проверялась и на Pixel 8. В настоящей машине ещё не проверялось.
 
 ---
 
-**English:** DashTube is an unofficial modification of [CarTube Auto](https://github.com/saneru12/cartube-auto) by saneru12. It adds a player next to the map, a clean full-screen player, quality selection, voice search and steering-wheel navigation for Android Auto. Only DashTube Split, our own player, can be downloaded here. It needs DashTube to receive videos and does not work with the original CarTube Auto. The modified CarTube APK is not distributed.
+**English:** DashTube is a new, unofficial project based on [CarTube Auto](https://github.com/saneru12/cartube-auto) by saneru12. It adds a player next to the map, a clean full-screen player, quality selection, voice search and steering-wheel navigation for Android Auto. Only DashTube Split, our own player, can be downloaded here. It needs DashTube to receive videos and does not work with the original CarTube Auto. The modified CarTube APK is not distributed.
