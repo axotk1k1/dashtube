@@ -30,8 +30,8 @@ DashTube состоит из двух приложений:
 
 | Приложение | SHA-256 |
 |---|---|
-| **[DashTube-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTube-v1.0.apk)** | `bc8e1354f66aadc1494361626bd0ef9958852b8ecad7da2e3d57677933a20ee1` |
-| **[DashTubeSplit-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTubeSplit-v1.0.apk)** | `ac019270c651aecce954147bb8a4b86b4c4ec68d519d0bb636e8e3e107383bfe` |
+| **[DashTube-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTube-v1.0.apk)** | `bb4dd24fd72811bf668ce6e1dc5445bf80b52e0cace0e2a96f7d2f0c14e750d7` |
+| **[DashTubeSplit-v1.0.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.0/DashTubeSplit-v1.0.apk)** | `6644696f8fbd169b49ad3ac597ba9bb87de61b461d550e95bd77411eae7897b1` |
 
 Приложения работают и по отдельности. Полный экран есть только в DashTube. Приложения ставятся на Android 11 и новее, но на экране машины DashTube появится только с Android 15.
 
@@ -109,7 +109,7 @@ DashTube состоит из двух приложений:
 | Назад | к предыдущей странице или выход | закрывает меню или полный экран |
 
 ## Что проверено
-Pixel 8 (Android 16) и эмулятор Android Auto (Desktop Head Unit). В настоящей машине ещё не проверялось.
+Pixel 8 и vivo V2419A (Android 16), эмулятор Android Auto (Desktop Head Unit). В настоящей машине ещё не проверялось.
 
 ---
 
