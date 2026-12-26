@@ -16,6 +16,16 @@ DashTube состоит из двух приложений:
 > [!WARNING]
 > Видео только для стоянки. Когда машина трогается, Android Auto закрывает DashTube, видео и звук останавливаются. В DashTube Split изображение на ходу скрывается, звук продолжает играть.
 
+## Скриншоты
+
+| Видео рядом с картой | На весь экран |
+|---|---|
+| <img src="docs/2-split-map.png" alt="DashTube Split: видео рядом с картой"> | <img src="docs/1-fullscreen.png" alt="DashTube: плеер на весь экран"> |
+| **Список для кнопок машины** | **Качество и «Без рекламы»** |
+| <img src="docs/3-split-list.png" alt="DashTube Split: список видео с рамкой выбора"> | <img src="docs/4-quality-noads.png" alt="Меню качества с пунктом «Без рекламы»"> |
+
+<sub>На скриншотах: Big Buck Bunny, © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).</sub>
+
 ## Скачать
 
 | Приложение | SHA-256 |
