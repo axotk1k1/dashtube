@@ -5,7 +5,7 @@
 
 **YouTube в Android Auto на весь экран и рядом с картой**
 
-Версия 1.0
+Версия 1.0 · [English](README.en.md)
 </div>
 
 DashTube состоит из двух приложений:
@@ -112,7 +112,5 @@ DashTube состоит из двух приложений:
 Pixel 8 и vivo V2419A (Android 16), эмулятор Android Auto (Desktop Head Unit). В настоящей машине ещё не проверялось.
 
 ---
-
-**English:** DashTube brings YouTube to Android Auto for use while parked: a full-screen player, a player next to the map (DashTube Split), ad blocking, SponsorBlock, quality selection, voice search and control with the car's knob, arrows and select button (in DashTube Split). DashTube closes when the car starts to move; Split hides the picture and keeps the sound.
 
 <sub>Неофициальный проект, не связан с Google и YouTube. Данные о спонсорских вставках: [SponsorBlock](https://sponsor.ajay.app), лицензия [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).</sub>
