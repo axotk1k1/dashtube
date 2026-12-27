@@ -5,18 +5,15 @@
 
 **YouTube в Android Auto на весь экран и рядом с картой**
 
-Версия 1.2 · [English](README.en.md)
+Версия 1.3 · [English](README.en.md)
 </div>
 
 DashTube состоит из двух приложений:
 
 - **DashTube**: лента, поиск и видео на весь экран
-- **DashTube Split**: видео рядом с Waze или Google Картами
+- **DashTube Split**: видео рядом с Waze или Google Картами, в том числе во время движения
 
 Работает на Android 11 и новее.
-
-> [!WARNING]
-> Видео только для стоянки. Когда машина трогается, DashTube на весь экран закрывается, а рядом с картой картинка скрывается и остаётся только звук.
 
 ## Скриншоты
 
@@ -32,8 +29,8 @@ DashTube состоит из двух приложений:
 
 | Приложение | SHA-256 |
 |---|---|
-| **[DashTube-v1.2.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.2/DashTube-v1.2.apk)** | `9f1d361fda7738cecf5994117f4026a9bc5cd98628beedd79cb76468904c0369` |
-| **[DashTubeSplit-v1.2.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.2/DashTubeSplit-v1.2.apk)** | `f282405407cb34a6f6d918e63e0fef17333d7b47c999028c730b350eb7f3ed7e` |
+| **[DashTube-v1.3.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3/DashTube-v1.3.apk)** | `1ffa9c9e5fb6ce76dfbc1b6a24db8634d88c7f385f9d3e2ee17dba6aca3ded50` |
+| **[DashTubeSplit-v1.3.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3/DashTubeSplit-v1.3.apk)** | `bab6f1dd7dfa59c445636126cdddd3d4fc8dbe08e2723aa9b3cd49e5c7fcfd26` |
 
 | Android | Что установить |
 |---|---|
@@ -46,7 +43,7 @@ DashTube состоит из двух приложений:
 ### Установка
 1. Установите APK на телефон.
 2. В настройках Android Auto 10 раз нажмите «Версия», затем в меню ⋮ откройте «Настройки для разработчиков» и включите «Неизвестные источники».
-3. Откройте DashTube и DashTube Split на телефоне и выдайте разрешения. Микрофон нужен для голосового поиска, местоположение и скорость нужны, чтобы скрывать видео на ходу. Уведомления для Split нужны кнопке «Рядом с картой».
+3. Откройте DashTube и DashTube Split на телефоне и выдайте разрешения. Микрофон нужен для голосового поиска, местоположение — для карты, уведомления для Split — кнопке «Рядом с картой».
 4. **На Android 11–14** выполните ещё шаг ниже.
 5. Переподключите телефон к машине. Если значка нет в меню, проверьте, отмечено ли приложение в списке приложений для меню в настройках Android Auto.
 
@@ -57,7 +54,7 @@ DashTube состоит из двух приложений:
 2. Если DashTube сообщит, что не получилось, сделайте это с компьютера. Включите на телефоне отладку по USB и выполните две команды, подтвердив оба окна на телефоне:
 
    ```bash
-   adb install -r DashTube-v1.2.apk
+   adb install -r DashTube-v1.3.apk
    adb shell am start -a android.intent.action.INSTALL_PACKAGE -d content://com.dashtube.apk/app.apk -t application/vnd.android.package-archive -p com.google.android.packageinstaller --grant-read-uri-permission --ez android.intent.extra.NOT_UNKNOWN_SOURCE true --es android.intent.extra.INSTALLER_PACKAGE_NAME com.android.vending
    ```
 
@@ -90,12 +87,12 @@ DashTube состоит из двух приложений:
 
 - Список и поиск видео, плеер, а рядом настоящая карта Android Auto: Waze или Google Карты, смотря что вы открывали последним
 - Видео можно передать из DashTube: нажмите «Рядом с картой», затем карточку вверху экрана. Оно продолжится с того же места
-- На ходу картинка скрывается, звук и карта остаются. На стоянке видео возвращается
+- Поддерживается просмотр видео в режиме Split во время движения автомобиля рядом с Waze или Google Картами
 - Кнопки скрываются сами
 
 На Android 11–14 этот экран открывает сам DashTube. Лента YouTube и видео на весь экран там доступны на телефоне.
 
-На Android 15 и новее Android Auto не всегда разрешает установленному из APK приложению встать рядом с родной картой. Тогда Split показывает рядом с видео собственную карту Google или Waze, выбор из списка только касанием, кнопки на руле могут не работать, а на ходу он закрывается вместе со звуком.
+На Android 15 и новее Android Auto не всегда разрешает установленному из APK приложению встать рядом с родной картой. Тогда Split показывает рядом с видео собственную карту Google или Waze, выбор из списка только касанием, кнопки на руле могут не работать.
 
 ### Качество видео
 - «Авто» или от 240p до 1080p, на экранах с большим разрешением и выше

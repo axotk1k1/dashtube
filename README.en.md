@@ -5,18 +5,15 @@
 
 **YouTube on Android Auto: full screen or next to the map**
 
-Version 1.2 · [Русский](README.md)
+Version 1.3 · [Русский](README.md)
 </div>
 
 DashTube is made up of two apps:
 
 - **DashTube**: feed, search and full-screen video
-- **DashTube Split**: video next to Waze or Google Maps
+- **DashTube Split**: video next to Waze or Google Maps, including while driving
 
 Works on Android 11 and newer.
-
-> [!WARNING]
-> Video is for use while parked only. When the car starts to move, full-screen DashTube closes; next to the map the picture is hidden and only the sound goes on.
 
 > [!NOTE]
 > The apps' own menus and messages are in Russian. The screenshots and the button names below show what to look for.
@@ -33,8 +30,8 @@ Works on Android 11 and newer.
 
 ## Download
 
-- **[DashTube-v1.2.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.2/DashTube-v1.2.apk)**
-- **[DashTubeSplit-v1.2.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.2/DashTubeSplit-v1.2.apk)**
+- **[DashTube-v1.3.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3/DashTube-v1.3.apk)**
+- **[DashTubeSplit-v1.3.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3/DashTubeSplit-v1.3.apk)**
 
 SHA-256 checksums are in the [Russian description](README.md#скачать).
 
@@ -51,7 +48,7 @@ Root is not needed.
 ### Installation
 1. Install the APKs on the phone.
 2. In Android Auto's settings tap "Version" 10 times, then open "Developer settings" from the ⋮ menu and turn on "Unknown sources".
-3. Open DashTube and DashTube Split on the phone and grant their permissions. The microphone is for voice search; location and speed are used to hide the video while driving. Split needs notifications for the «Рядом с картой» ("Next to the map") button.
+3. Open DashTube and DashTube Split on the phone and grant their permissions. The microphone is for voice search, location is for the map, and Split needs notifications for the «Рядом с картой» ("Next to the map") button.
 4. **On Android 11 to 14** also do the step below.
 5. Reconnect the phone to the car. If an icon is missing from the menu, check that the app is ticked in the launcher's app list in Android Auto's settings.
 
@@ -62,7 +59,7 @@ On these versions Android Auto shows DashTube only if it was installed by Google
 2. If DashTube reports that it did not work, use a computer. Turn on USB debugging on the phone, run these two commands and confirm both windows on the phone:
 
    ```bash
-   adb install -r DashTube-v1.2.apk
+   adb install -r DashTube-v1.3.apk
    adb shell am start -a android.intent.action.INSTALL_PACKAGE -d content://com.dashtube.apk/app.apk -t application/vnd.android.package-archive -p com.google.android.packageinstaller --grant-read-uri-permission --ez android.intent.extra.NOT_UNKNOWN_SOURCE true --es android.intent.extra.INSTALLER_PACKAGE_NAME com.android.vending
    ```
 
@@ -95,12 +92,12 @@ To turn it off, untick «Без рекламы» ("No ads") in the quality menu,
 
 - Video list, search and player next to Android Auto's own map: Waze or Google Maps, whichever you opened last
 - To send a video from DashTube, press «Рядом с картой» ("Next to the map"), then tap the card at the top of the screen. It continues from the same place
-- While driving the picture is hidden, and the sound and the map stay. The video comes back once you are parked
+- Supports watching video in Split mode while driving next to Waze or Google Maps
 - The controls hide by themselves
 
 On Android 11 to 14 DashTube itself opens this screen. The YouTube feed and full-screen video are available on the phone there.
 
-On Android 15 and newer Android Auto does not always let an app installed from an APK stand next to its own map. Split then shows its own Google or Waze map beside the video, videos in the list are chosen by touch only, the steering wheel buttons may not work, and it closes, sound included, when the car starts to move.
+On Android 15 and newer Android Auto does not always let an app installed from an APK stand next to its own map. Split then shows its own Google or Waze map beside the video, videos in the list are chosen by touch only, and the steering wheel buttons may not work.
 
 ### Video quality
 - Auto («Авто») or 240p to 1080p, and higher on screens with a higher resolution
