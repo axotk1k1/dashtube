@@ -5,19 +5,18 @@
 
 **YouTube on Android Auto: full screen or next to the map**
 
-Version 1.1 · [Русский](README.md)
+Version 1.2 · [Русский](README.md)
 </div>
 
 DashTube is made up of two apps:
 
 - **DashTube**: feed, search and full-screen video
-- **DashTube Split**: YouTube and a map side by side on one screen
+- **DashTube Split**: video next to Waze or Google Maps
+
+Works on Android 11 and newer.
 
 > [!WARNING]
-> Video is for use while parked only. When the car starts to move, Android Auto closes both apps, and picture and sound stop.
-
-> [!IMPORTANT]
-> Android 15 or newer is required. The apps install on Android 11 to 14, but they do not appear in the car's menu there: this is a limit of Android Auto.
+> Video is for use while parked only. When the car starts to move, full-screen DashTube closes; next to the map the picture is hidden and only the sound goes on.
 
 > [!NOTE]
 > The apps' own menus and messages are in Russian. The screenshots and the button names below show what to look for.
@@ -27,29 +26,47 @@ DashTube is made up of two apps:
 | Video next to the map | Full screen |
 |---|---|
 | <img src="docs/2-split-map.png" alt="DashTube Split: video next to the map"> | <img src="docs/1-fullscreen.png" alt="DashTube: full-screen player"> |
-| **Split's list in the emulator** | **Quality and ad blocking** |
+| **Video list next to the map** | **Quality and ad blocking** |
 | <img src="docs/3-split-list.png" alt="DashTube Split: video list with the selection frame"> | <img src="docs/4-quality-noads.png" alt="Quality menu with the ad blocking switch"> |
 
-<sub>Taken in the Android Auto emulator. In a car Split looks different: YouTube's page on the left, Google Maps on the right. Shown in the screenshots: Big Buck Bunny, © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).</sub>
+<sub>Shown in the screenshots: Big Buck Bunny, © Blender Foundation, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).</sub>
 
 ## Download
 
-- **[DashTube-v1.1.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.1/DashTube-v1.1.apk)**
-- **[DashTubeSplit-v1.1.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.1/DashTubeSplit-v1.1.apk)**
+- **[DashTube-v1.2.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.2/DashTube-v1.2.apk)**
+- **[DashTubeSplit-v1.2.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.2/DashTubeSplit-v1.2.apk)**
 
 SHA-256 checksums are in the [Russian description](README.md#скачать).
 
-Each app also works on its own. Both need Android 15 or newer. Root is not needed.
+| Android | What to install |
+|---|---|
+| 15 and newer | both apps |
+| 11 to 14 | DashTube only: the screen with the map is built in |
+
+Root is not needed.
 
 > [!TIP]
-> Updating? Install both new versions together, over the old ones. If the new Split does not install or shows up as a second icon, uninstall the old one.
+> Updating? Install the new versions over the old ones, both together on Android 15 and newer.
 
 ### Installation
-1. Install both APKs on the phone.
+1. Install the APKs on the phone.
 2. In Android Auto's settings tap "Version" 10 times, then open "Developer settings" from the ⋮ menu and turn on "Unknown sources".
-3. Open DashTube on the phone and allow the microphone, which voice search needs.
-4. Open DashTube Split on the phone and grant its permissions. Location is used by the map, speed is used to hide the video while driving.
+3. Open DashTube and DashTube Split on the phone and grant their permissions. The microphone is for voice search; location and speed are used to hide the video while driving. Split needs notifications for the «Рядом с картой» ("Next to the map") button.
+4. **On Android 11 to 14** also do the step below.
 5. Reconnect the phone to the car. If an icon is missing from the menu, check that the app is ticked in the launcher's app list in Android Auto's settings.
+
+### Extra step for Android 11 to 14
+On these versions Android Auto shows DashTube only if it was installed by Google's system installer and marked as coming from Google Play. The phone must have that installer (`com.google.android.packageinstaller`).
+
+1. Open DashTube on the phone. It offers to install itself once more: tap «Продолжить» ("Continue"), then "Update". Your sign-in and settings are kept.
+2. If DashTube reports that it did not work, use a computer. Turn on USB debugging on the phone, run these two commands and confirm both windows on the phone:
+
+   ```bash
+   adb install -r DashTube-v1.2.apk
+   adb shell am start -a android.intent.action.INSTALL_PACKAGE -d content://com.dashtube.apk/app.apk -t application/vnd.android.package-archive -p com.google.android.packageinstaller --grant-read-uri-permission --ez android.intent.extra.NOT_UNKNOWN_SOURCE true --es android.intent.extra.INSTALLER_PACKAGE_NAME com.android.vending
+   ```
+
+Repeat this step after every update.
 
 ## Features
 
@@ -76,10 +93,14 @@ To turn it off, untick «Без рекламы» ("No ads") in the quality menu,
 ### DashTube Split
 <img src="docs/icon-split.png" width="80" align="right" alt="DashTube Split">
 
-- YouTube on the left: feed, search and player. Google Maps with your location on the right
-- One button hides the map, and the video fills the screen
-- To send a video from DashTube, press «Рядом с картой» ("Next to the map"), then open DashTube Split from the menu. It continues from the same place
+- Video list, search and player next to Android Auto's own map: Waze or Google Maps, whichever you opened last
+- To send a video from DashTube, press «Рядом с картой» ("Next to the map"), then tap the card at the top of the screen. It continues from the same place
+- While driving the picture is hidden, and the sound and the map stay. The video comes back once you are parked
 - The controls hide by themselves
+
+On Android 11 to 14 DashTube itself opens this screen. The YouTube feed and full-screen video are available on the phone there.
+
+On Android 15 and newer Android Auto does not always let an app installed from an APK stand next to its own map. Split then shows its own Google or Waze map beside the video, videos in the list are chosen by touch only, the steering wheel buttons may not work, and it closes, sound included, when the car starts to move.
 
 ### Video quality
 - Auto («Авто») or 240p to 1080p, and higher on screens with a higher resolution
@@ -89,8 +110,8 @@ To turn it off, untick «Без рекламы» ("No ads") in the quality menu,
 - Say what to find and pick a video from the results
 - Uses the phone's microphone; Google's service recognises the speech
 
-### Steering wheel buttons
-In DashTube:
+### The car's buttons
+In full-screen DashTube:
 
 | Button | In the list | During a video |
 |---|---|---|
@@ -99,12 +120,9 @@ In DashTube:
 | Previous, on the first video | selects the microphone | |
 | Back | previous page or exit | closes the menu or full screen |
 
-In DashTube Split pause, next, previous and Back work during a video. Videos in the list are chosen by touch.
+Next to the map, videos in the list are chosen with the knob or the arrows, and pause, next and previous work during a video.
 
-The knob and the arrows do not work in a car: Android Auto passes only Back and the steering wheel buttons to ordinary app screens.
-
-## Tested on
-Pixel 8 and vivo V2419A (Android 16) with the Android Auto emulator (Desktop Head Unit). On both phones Android Auto shows Split in its own list of apps. Not yet tested in a real car.
+While other music is playing, the steering wheel buttons control it. Start a video by touch and they switch to DashTube.
 
 ---
 
