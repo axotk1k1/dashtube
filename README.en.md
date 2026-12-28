@@ -5,7 +5,7 @@
 
 **YouTube on Android Auto: full screen or next to the map**
 
-Version 1.3 · [Русский](README.md)
+Version 1.3.1 · [Русский](README.md)
 </div>
 
 DashTube is made up of two apps:
@@ -30,8 +30,8 @@ Works on Android 11 and newer.
 
 ## Download
 
-- **[DashTube-v1.3.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3/DashTube-v1.3.apk)**
-- **[DashTubeSplit-v1.3.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3/DashTubeSplit-v1.3.apk)**
+- **[DashTube-v1.3.1.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3.1/DashTube-v1.3.1.apk)**
+- **[DashTubeSplit-v1.3.1.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3.1/DashTubeSplit-v1.3.1.apk)**
 
 SHA-256 checksums are in the [Russian description](README.md#скачать).
 
@@ -59,7 +59,7 @@ On these versions Android Auto shows DashTube only if it was installed by Google
 2. If DashTube reports that it did not work, use a computer. Turn on USB debugging on the phone, run these two commands and confirm both windows on the phone:
 
    ```bash
-   adb install -r DashTube-v1.3.apk
+   adb install -r DashTube-v1.3.1.apk
    adb shell am start -a android.intent.action.INSTALL_PACKAGE -d content://com.dashtube.apk/app.apk -t application/vnd.android.package-archive -p com.google.android.packageinstaller --grant-read-uri-permission --ez android.intent.extra.NOT_UNKNOWN_SOURCE true --es android.intent.extra.INSTALLER_PACKAGE_NAME com.android.vending
    ```
 
@@ -86,6 +86,7 @@ To turn it off, untick «Без рекламы» ("No ads") in the quality menu,
 - Mini player: the video keeps playing while you browse the feed
 - Sound turns on by itself, although YouTube starts videos muted
 - Opens videos shared from other apps (Share → DashTube)
+- Built-in Android Auto media service (`MediaBrowserService`): YouTube video list, steering wheel controls, and audio playback while driving via "Unknown sources" without root
 
 ### DashTube Split
 <img src="docs/icon-split.png" width="80" align="right" alt="DashTube Split">

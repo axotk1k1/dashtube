@@ -5,7 +5,7 @@
 
 **YouTube в Android Auto на весь экран и рядом с картой**
 
-Версия 1.3 · [English](README.en.md)
+Версия 1.3.1 · [English](README.en.md)
 </div>
 
 DashTube состоит из двух приложений:
@@ -29,8 +29,8 @@ DashTube состоит из двух приложений:
 
 | Приложение | SHA-256 |
 |---|---|
-| **[DashTube-v1.3.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3/DashTube-v1.3.apk)** | `1ffa9c9e5fb6ce76dfbc1b6a24db8634d88c7f385f9d3e2ee17dba6aca3ded50` |
-| **[DashTubeSplit-v1.3.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3/DashTubeSplit-v1.3.apk)** | `bab6f1dd7dfa59c445636126cdddd3d4fc8dbe08e2723aa9b3cd49e5c7fcfd26` |
+| **[DashTube-v1.3.1.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3.1/DashTube-v1.3.1.apk)** | `ec0135ed9c5010ea119511ea8fee02ee455f2a5778854fedb0def78991b28bc9` |
+| **[DashTubeSplit-v1.3.1.apk](https://github.com/axotk1k1/dashtube/releases/download/v1.3.1/DashTubeSplit-v1.3.1.apk)** | `1372d533c540ffd1f14358afaa70654daf18cab3ce6eff7c4fd930e9cff3e89a` |
 
 | Android | Что установить |
 |---|---|
@@ -54,7 +54,7 @@ DashTube состоит из двух приложений:
 2. Если DashTube сообщит, что не получилось, сделайте это с компьютера. Включите на телефоне отладку по USB и выполните две команды, подтвердив оба окна на телефоне:
 
    ```bash
-   adb install -r DashTube-v1.3.apk
+   adb install -r DashTube-v1.3.1.apk
    adb shell am start -a android.intent.action.INSTALL_PACKAGE -d content://com.dashtube.apk/app.apk -t application/vnd.android.package-archive -p com.google.android.packageinstaller --grant-read-uri-permission --ez android.intent.extra.NOT_UNKNOWN_SOURCE true --es android.intent.extra.INSTALLER_PACKAGE_NAME com.android.vending
    ```
 
@@ -81,6 +81,7 @@ DashTube состоит из двух приложений:
 - Мини-окно: видео продолжает играть, пока вы листаете ленту
 - Звук включается сам: YouTube запускает видео без него
 - Открывает видео, которыми вы поделились из других приложений («Поделиться» → DashTube)
+- Встроенный медиасервис Android Auto (`MediaBrowserService`): список видео YouTube, управление с кнопок на руле и воспроизведение звука на ходу через «Неизвестные источники» без root
 
 ### DashTube Split
 <img src="docs/icon-split.png" width="80" align="right" alt="DashTube Split">
